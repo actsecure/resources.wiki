@@ -13,7 +13,7 @@ In most cases, you will have to sacrifice some convenience in order to have bett
 
 ## 1) Use a password manager
 
-Password managers are standalone apps or browser extensions that will remember your passwords for you in an encrypted vault that you open with a single master password. We recommend [LastPass](http://www.lastpass.com) or [1Password](https://1password.com/).
+Password managers are standalone apps or browser extensions that will remember your passwords for you in an encrypted vault that you open with a single master password. We recommend [LastPass](http://www.lastpass.com) or [1Password](https://1password.com/). For more info, check out our [[password security]] guide.
 
 ## 2) Use two-factor authentication on important accounts
 
