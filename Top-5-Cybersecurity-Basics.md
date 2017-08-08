@@ -1,4 +1,15 @@
-Cybersecurity is not a one-size-fits-all endeavor. The tools to protect you will vary depending on who your attacker is. In most cases, you will have to sacrifice some convenience in order to have better privacy & security. This list focuses on steps you can take that are not too inconvenient. They will protect you from some attackers and not others. Consider this list a foundation that you can build upon. 
+> # tl;dr: 
+> The tools to protect you will vary depending on who your attacker is.
+>
+> If you're worried about random assholes on the internet harassing you, do #2 and #5. 
+>
+> If you want to make it harder for the government to monitor you, do #3, #4 and #5. 
+>
+> And everyone should do #1. It's just way easier.
+>
+***
+
+In most cases, you will have to sacrifice some convenience in order to have better privacy & security. This list focuses on steps you can take that are not too inconvenient. Consider this list a foundation that you can build upon.
 
 ## 1) Use a password manager
 
