@@ -2,7 +2,7 @@ Cybersecurity is not a one-size-fits-all endeavor. The tools to protect you will
 
 ## 1) Use a password manager
 
-Password managers are standalone apps or browser extensions that will remember your passwords for you in an encrypted vault that you open with a single master password. We recommend [LastPass](http://www.lastpass.com).
+Password managers are standalone apps or browser extensions that will remember your passwords for you in an encrypted vault that you open with a single master password. We recommend [LastPass](http://www.lastpass.com) or [1Password](https://1password.com/).
 
 ## 2) Use two-factor authentication on important accounts
 
