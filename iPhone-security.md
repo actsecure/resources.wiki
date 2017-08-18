@@ -3,6 +3,7 @@
 * [Updating software](#updatingsoftware)
 
 <a name="securingtouchid"/>
+
 ## Securing Touch ID
 
 1. This section will lock down your Touch ID, passcode, and lockscreen settings. Open the Settings app.
@@ -30,6 +31,7 @@
     ![Touch ID & Passcode screen hilighting Allow Access When Locked section](iPhone-security-images/securingtouchid-6.jpg)
 
 <a name="updatingsoftware"/>
+
 ## Updating software
 
 1. This section will make sure your iPhone's software is up to date. If your software isn't up to date, you could be running software that is vulnerable to hacking attempts. Open the Settings app.
