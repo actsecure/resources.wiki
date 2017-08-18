@@ -1,5 +1,3 @@
-## Securing your Facebook profile
-
 1. Remember, your current Profile Pictures and Cover Photos are ALWAYS publicly viewable if someone searches for you within Facebook. They should never include key identifiers such as where you live or work. This setting cannot be altered if you use Facebook. You can choose to hide previous Profile and Cover images though, by hovering over them and clicking the Edit or Remove button at the top-right of each.
 
 ![Edit or Remove button at top-right of Cover Photos](Securing-your-Facebook-profile-images/1.jpg)
@@ -9,8 +7,8 @@
 ![Settings link in top-right dropdown menu](Securing-your-Facebook-profile-images/2.jpg)
 
 3. First make sure that your **Privacy** settings are correct. Highlights include:
-    * Make sure your profile is not searchable via search engines such as Google. 
-    * Your Friends list should not be visible to anyone, not even your friends. You cannot control if your friends are allowing you to be visible within their list, but you can ask them to make the same setting change on their account.
+    a. Make sure your profile is not searchable via search engines such as Google. 
+    b. Your Friends list should not be visible to anyone, not even your friends. You cannot control if your friends are allowing you to be visible within their list, but you can ask them to make the same setting change on their account.
     ![Privacy Settings and Tools page hilighting friends list and search engine settings](Securing-your-Facebook-profile-images/3b.jpg)
 
 4. You probably have some **Apps** integrated via Facebook. They also can share large amounts of your Facebook data with folks that are interested. Something as innocuous as Etsy has the ability to share your email, birthdate and Profile info, unless you change those privacy settings in the application. Check each App, remove the ones you aren’t using, and secure the ones that you are. You can view the details for what each App has access to by selecting it.
