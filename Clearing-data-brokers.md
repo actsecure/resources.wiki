@@ -1,7 +1,7 @@
 ## Data brokers with a single step to opt-out
 * https://www.spokeo.com/optout
 * http://www.spydialer.com/optout.aspx
-* http://www.whitepages.com/suppression_requests `I haven't been able to make a successful request yet, it throws errors.`
+* http://www.whitepages.com/suppression_requests `process is kind of a hassle though`
 
 ## Data brokers which are a huge hassle to get cleared
 
