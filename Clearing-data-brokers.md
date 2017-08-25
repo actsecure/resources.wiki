@@ -1,7 +1,7 @@
 ## Data brokers with a single step to opt-out
 
 Data broker | Opt-out method | Opt-out link
---- | ---
+--- | --- | ---
 Spokeo | Online | https://www.spokeo.com/optout
 SpyDialer | ? | http://www.spydialer.com/optout.aspx
 Whitepages | Online | http://www.whitepages.com/suppression_requests `process is kind of a hassle though`
