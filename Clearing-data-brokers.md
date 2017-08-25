@@ -16,6 +16,7 @@ PeekYou | Online | http://www.peekyou.com/about/contact/optout/index.php
 Many data brokers, such as [pipl](https://pipl.com/help/remove/) require you to chase down all of the source material and ask for it to be removed. Others require you to submit a scanned form of ID like a driver's license, send them a notarized document by mail, or register an account on their site (which means providing them with more personal data...). If you want to try removing yourself from a data broker site and are required to register, consider using a service like [10 Minute Mail](https://10minutemail.com) instead of providing your personal email address.
 
 Data broker | Opt-out method | Opt-out link
+--- | --- | ---
 Intelius | Online (requires scanned ID, sketchy and probably not worth it) | https://www.intelius.com/optout
 MyLife | Phone (online method is sketchy and doesn't work, not sure about phone) | https://www.mylife.com/faq.pub
 Pipl | N/A | https://pipl.com/help/remove/
