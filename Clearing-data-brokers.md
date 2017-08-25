@@ -3,14 +3,10 @@
 Data broker | Opt-out method | Opt-out link
 --- | --- | ---
 Spokeo | Online | https://www.spokeo.com/optout
-SpyDialer | ? | http://www.spydialer.com/optout.aspx
+SpyDialer | Online | http://www.spydialer.com/optout.aspx
 Whitepages | Online | http://www.whitepages.com/suppression_requests `process is kind of a hassle though`
-PrivateEye | Mail | https://secure.privateeye.com/optout-form.pdf
-MyLife | Phone (online method is sketchy and doesn't work, not sure about phone) | https://www.mylife.com/faq.pub
-Radaris | Online (kind of sketchy, only able to make profile "private" after registering and claiming it | https://radaris.com/page/how-to-remove
 Instant Checkmate | Online | https://www.instantcheckmate.com/opt-out/
 BeenVerified | Online | https://www.beenverified.com/f/optout/search
-Intelius | Online (requires scanned ID, sketchy and probably not worth it) | https://www.intelius.com/optout
 PeopleSmart | Online | https://www.peoplesmart.com/optout-go
 USA People Search | Online | https://www.usa-people-search.com/manage/default.aspx
 PublicRecords360 | Online (sketcy, requires scanned ID) | http://www.publicrecords360.com/optout.html
@@ -19,7 +15,14 @@ PeekYou | Online | http://www.peekyou.com/about/contact/optout/index.php
 
 ## Data brokers which are a huge hassle to get cleared
 
-Many data brokers, such as [pipl](https://pipl.com/help/remove/) require you to chase down all of the source material and ask for it to be removed.
+Many data brokers, such as [pipl](https://pipl.com/help/remove/) require you to chase down all of the source material and ask for it to be removed. Others require you to submit a scanned form of ID like a driver's license, send them a notarized document by mail, or register an account on their site (which means providing them with more personal data...). If you want to try removing yourself from a data broker site and are required to register, consider using a service like [10 Minute Mail](https://10minutemail.com) instead of providing your personal email address.
+
+Data broker | Opt-out method | Opt-out link
+Pipl | N/A | https://pipl.com/help/remove/
+Radaris | Online (kind of sketchy, only able to make profile "private" after registering and claiming it | https://radaris.com/page/how-to-remove
+Intelius | Online (requires scanned ID, sketchy and probably not worth it) | https://www.intelius.com/optout
+MyLife | Phone (online method is sketchy and doesn't work, not sure about phone) | https://www.mylife.com/faq.pub
+PrivateEye | Mail | https://secure.privateeye.com/optout-form.pdf
 
 ## Resources for clearing data brokers
 `These need to be unpacked and organized. Don't panic. We're in this for the long fight.`
