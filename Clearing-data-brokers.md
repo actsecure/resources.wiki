@@ -10,6 +10,7 @@ PeopleSmart | Online | https://www.peoplesmart.com/optout-go
 USA People Search | Online | https://www.usa-people-search.com/manage/default.aspx
 PeopleFinders | Online | https://www.peoplefinders.com/manage/
 PeekYou | Online | http://www.peekyou.com/about/contact/optout/index.php
+FamilyTreeNow | Online | https://www.familytreenow.com/optout
 
 ## Data brokers which are a huge hassle to get cleared
 
