@@ -19,6 +19,7 @@ FamilyTreeNow | Online | https://www.familytreenow.com/optout
 * https://onlinesafety.feministfrequency.com/en/#preventing-doxxing - has some opt out links, generally a good guide for folks whose attackers are individuals to organized mobs.
 * https://hide.me/en/blog/2016/02/how-to-remove-your-personal-info-from-data-brokers/
 * https://www.stopdatamining.me/opt-out-list/ - Might be largely out of date but has a lot
+* https://www.privacyrights.org/data-brokers - Probably the largest list of data brokers, but many are essentially clones of one another, and some links are dead.
 
 ## Services
 * http://reputation.com/ - will clear your data from paid sites and monitor them going forward.
