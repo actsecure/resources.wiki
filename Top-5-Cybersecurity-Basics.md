@@ -14,19 +14,20 @@ In most cases, you will have to sacrifice some convenience in order to have bett
 ## 1) Use a password manager
 
 Password managers are standalone apps or browser extensions that will remember your passwords for you in an encrypted vault that you open with a single master password. We recommend [LastPass](http://www.lastpass.com) or [1Password](https://1password.com/). For more info, check out our [[password security]] guide.
+It's also a good idea to use [two-factor authentication](https://www.eff.org/deeplinks/2017/09/guide-common-types-two-factor-authentication-web) on important accounts. Two factor authentication comes in many forms, the easiest are text messages or authenticator apps you can run on your phone. Good password practices can help reduce the chances of important accounts being hacked, but for really critical accounts, using a second authentication factor means that even if your password is somehow compromised, attackers cannot log into your account without also hacking your phone. Critical accounts probably include your banking or credit card websites and your primary email account (whichever one you would use for most of your password reset options on other websites). A password manager can also aid you in using some forms of 2FA.
 
-## 2) Use two-factor authentication on important accounts
-
-Two factor authentication comes in many forms, the easiest are text messages or authenticator apps you can run on your phone. Good password practices can help reduce the chances of important accounts being hacked, but for really critical accounts, using a second authentication factor means that even if your password is somehow compromised, attackers cannot log into your account without also hacking your phone. Critical accounts probably include your banking or credit card websites and your primary email account (whichever one you would use for most of your password reset options on other websites).
-
-## 3) Encrypt your communications
+## 2) Encrypt your communications
 
 * [Signal](https://whispersystems.org/) - Encrypted chat / SMS.
 * [WhatsApp](https://www.whatsapp.com/) - Also encrypted chat / SMS. Owned by Facebook but still [widely trusted](https://whispersystems.org/blog/there-is-no-whatsapp-backdoor/).
 * [Protonmail](https://protonmail.com/) - An email provider that will encrypt messages for you when you email other people who are on Protonmail.
 
-## 4) Keep software updated
-Malware such as viruses or spyware can make your computer or phone sluggish and unusable, and they can also be used to harvest information about you. While some infections are targeted to organizations or individuals, most of the time no one is after you personally, they just released their virus into the wild and you caught it. The most damaging infections typically make use of what are called "known vulnerabilities" in your operating system or browser. These vulnerabilities are bugs or loopholes that can be used to control aspects of your machine. These holes get fixed regularly by software updates, which is why it's important to keep your operating system, browser, or other major applications up to date. Software which is no longer being updated by the company that maintains it (like Windows XP) will eventually have several publicly known holes and can be very unsafe to run. Most operating systems and browsers will prompt you to update them when updates are available. Take the time to run these updates regularly.
+## 3) Lock down your social media
 
-## 5) Personal data on the internet
-If a determined person on the internet wants to harm you, your biggest worry should be any personal data currently available on the internet. Unfortunately, most online services collect data about you, and many sell it to data brokers who are mainly serving the online advertising industry. This data can include your full name, address, and can be used to track or intimidate you. Cleaning up your personal data on the internet is an ongoing process, but our guide to [[clearing data brokers]] can help you get started. 
+* [[Securing your Facebook profile]]
+
+## 4) Clearing data brokers
+If a determined person on the internet wants to harm you, your biggest worry should be any personal data currently available on the internet. Unfortunately, most online services and businesses collect data about you, and many sell it to data brokers who are mainly serving the online advertising industry. This data can include your full name, phone number, address, social media accounts, and any number of personal details. This can be used to track or intimidate you. Cleaning up your personal data on the internet is an ongoing process, but our guide to [[clearing data brokers]] can help you get started.
+
+## 5) Hide your identity
+Because cleaning data brokers is a never-ending process (thank you, capitalist surveillance state) another good strategy is to spread misinformation about your identity. Wherever possible, don't use your legal name for activism work or in exposed contexts like on social media. Post a false birthday, address, or phone number. When you register for discount clubs or other services that ask for personal information but don't really need it (i.e. they aren't delivering something to your address that you actually want) take the opportunity to put out some fake information. Make it look real though, and over time you can get your data broker entries to be harder to navigate.
