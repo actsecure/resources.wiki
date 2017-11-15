@@ -1,9 +1,9 @@
 > # tl;dr: 
 > The tools to protect you will vary depending on who your attacker is.
 >
-> If you're worried about random assholes on the internet harassing you, do #2 and #5. 
+> If you're worried about random assholes on the internet harassing you, do #3, #4 and #5. 
 >
-> If you want to make it harder for the government to monitor you, do #3, #4 and #5. 
+> If you want to make it harder for the government to monitor you, do #2 and #5. 
 >
 > And everyone should do #1. It's just way easier.
 >
