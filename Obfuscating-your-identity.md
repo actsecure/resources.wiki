@@ -1,10 +1,13 @@
 # Basic principles of obfuscating your identity
 
-## Make it convenient for yourself
-
-
 ## Maintain consistent false data
-To get false data to look plausible and get it to propagate through data brokers, it's best to maintain two or three consistent profiles of false data. If you use a password manager, many have a "form fill" option that you can use to essentially manage identities. Make it easy for yourself. Prepare a few plausible profiles in advance and use them consistently. The form fill feature will make it an easy, one-click process.
+To get false data to look plausible and get it to propagate through data brokers, it's best to maintain two or three consistent profiles of false data. Prepare a few plausible profiles in advance and use them consistently.
+
+## Make it convenient for yourself
+If you use a password manager, many have a "form fill" option that you can use to essentially manage identities. Make it easy for yourself. The form fill feature will make it an easy, one-click process.
+
+## "Draw a line" between your name and your contact info
+
 
 Here are some templates:
 
