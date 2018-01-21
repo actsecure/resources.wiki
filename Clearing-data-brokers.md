@@ -36,6 +36,7 @@ FamilyTreeNow | Online | https://www.familytreenow.com/optout
 ## Guides
 These are all additional resources, with a little context. We are in the process of digesting these guides and incorporating them into this wiki. Feel free to peruse them yourself though!
 
+* https://www.privacyduck.com/resources/ - Privacy Duck has a DIY opt-out guide that covers the sites they opt out of in their service. It's very comprehensive and up to date.
 * https://yoursosteam.wordpress.com/2015/08/30/remove-your-mailing-address-from-data-broker-sites/ - This guide is awesome, but has some outdated links.
 * http://techcovered.blogspot.com/2013/02/how-to-not-be-searchable-on-internet.html - some links outdated
 * https://medium.com/thelist/9-ways-to-dodge-trolls-a-feminists-guide-to-digital-security-471f66b98c79 - has info on making your address and phone number harder to find.
