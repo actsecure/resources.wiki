@@ -17,6 +17,7 @@ Password managers are standalone apps or browser extensions that will remember y
 It's also a good idea to use [two-factor authentication](https://www.eff.org/deeplinks/2017/09/guide-common-types-two-factor-authentication-web) on important accounts. Two factor authentication comes in many forms, the easiest are text messages or authenticator apps you can run on your phone. Good password practices can help reduce the chances of important accounts being hacked, but for really critical accounts, using a second authentication factor means that even if your password is somehow compromised, attackers cannot log into your account without also hacking your phone. Critical accounts probably include your banking or credit card websites and your primary email account (whichever one you would use for most of your password reset options on other websites). A password manager can also aid you in using some forms of 2FA.
 
 ## 2) Encrypt your communications
+Encryption is primarily for hiding what you're saying from the state or elite hackers (i.e. corporate espionage). Even if these are not major concerns for you, they may be for people you're talking with. We recommend incorporating easy to use encryption into your everyday communications. Some examples:
 
 * [Signal](https://whispersystems.org/) - Encrypted chat / SMS.
 * [WhatsApp](https://www.whatsapp.com/) - Also encrypted chat / SMS. Owned by Facebook but still [widely trusted](https://whispersystems.org/blog/there-is-no-whatsapp-backdoor/).
@@ -24,10 +25,11 @@ It's also a good idea to use [two-factor authentication](https://www.eff.org/dee
 
 ## 3) Lock down your social media
 
-* [[Securing your Facebook profile]]
+* [[Securing your Facebook profile]] is one of the top things you can do to reduce the risk of doxxing.
+* Overall, try to [[reduce your digital footprint|Reducing your digital footprint]].
 
 ## 4) Clearing data brokers
-If a determined person on the internet wants to harm you, your biggest worry should be any personal data currently available on the internet. Unfortunately, most online services and businesses collect data about you, and many sell it to data brokers who are mainly serving the online advertising industry. This data can include your full name, phone number, address, social media accounts, and any number of personal details. This can be used to track or intimidate you. Cleaning up your personal data on the internet is an ongoing process, but our guide to [[clearing data brokers]] can help you get started.
+If a determined person on the internet wants to harm you, your biggest worry should be any personal data currently available on the internet. Unfortunately, most online services and businesses collect data about you, and many sell it to data brokers who are mainly serving the online advertising industry. This data can include your full name, phone number, address, social media accounts, and any number of personal details. This can be used to track or intimidate you. Cleaning up your personal data on the internet can be overwhelming, but our guide to [[clearing data brokers]] can help you get started.
 
 ## 5) Hide your identity
-Because cleaning data brokers is a never-ending process (thank you, capitalist surveillance state) another good strategy is to spread misinformation about your identity. Wherever possible, don't use your legal name for activism work or in exposed contexts like on social media. Post a false birthday, address, or phone number. When you register for discount clubs or other services that ask for personal information but don't really need it (i.e. they aren't delivering something to your address that you actually want) take the opportunity to put out some fake information. Make it look real though, and over time you can get your data broker entries to be harder to navigate.
+Because cleaning data brokers is a never-ending process (thank you, capitalist surveillance state) another good strategy is to spread misinformation about your identity. This is a long term project, and a part of good security hygiene. Check out our guide to [[obfuscating your identity]] for ideas.
