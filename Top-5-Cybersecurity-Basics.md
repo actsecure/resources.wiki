@@ -26,6 +26,9 @@ Encryption is primarily for hiding what you're saying from the state or elite ha
 ## 3) Lock down your social media
 
 * [[Securing your Facebook profile]] is one of the top things you can do to reduce the risk of doxxing.
+* Check out [Twitter's privacy options](https://help.twitter.com/en/safety-and-security#ads-and-data-privacy)
+* Learn about [privacy options on Instagram](https://help.instagram.com/116024195217477/)
+* On Snapchat you can [change who can send you messages, see your Story](https://support.snapchat.com/en-US/a/privacy-settings), or [opt-out of "Find friends"](https://support.snapchat.com/en-US/article/link-number) if you're concerned about harassment from people who get a hold of your phone number.
 * Overall, try to [[reduce your digital footprint|Reducing your digital footprint]].
 
 ## 4) Clearing data brokers
