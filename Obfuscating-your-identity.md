@@ -16,7 +16,7 @@ Disappearing from the system all at once is extremely difficult, not to mention 
 #### Maintain consistent false data
 To get false data to look plausible and get it to propagate through data brokers, it's best to maintain two or three consistent profiles of false data. Prepare a few plausible profiles in advance and use them consistently.
 
-## Testing the waters
+## New habits
 There are things you can do to improve your day-to-day trackability. These are foundational habits to get into that will help you if you decide you want to compartmentalize your identity more thoroughly.
 
 #### Use a password manager
