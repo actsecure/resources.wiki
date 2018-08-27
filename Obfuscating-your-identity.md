@@ -7,11 +7,11 @@
 >
 
 ## Principles
-#### Build better habits over time
-Disappearing from the system all at once is extremely difficult, not to mention a huge hassle to maintain. Start small and work on being more mindful of your personal information.
-
 #### Make it convenient for yourself
 Make it easy for yourself. Using false data requires some discipline and you should absolutely build in safeguards and assume you will mess up from time to time.
+
+#### Build better habits over time
+Disappearing from the system all at once is extremely difficult, not to mention a huge hassle to maintain. Start small and work on being more mindful of your personal information.
 
 #### Maintain consistent false data
 To get false data to look plausible and get it to propagate through data brokers, it's best to maintain two or three consistent profiles of false data. Prepare a few plausible profiles in advance and use them consistently.
