@@ -10,7 +10,7 @@ Once you start looking yourself up in data brokers, most people find a lot of re
 Unfortunately not all data brokers provide an opt-out, and some of the ones that do require so much identity verification from you that it feels like an invasion of privacy just to opt out. Go with what you're comfortable with and the capacity you have. Opting out of every broker that offers it won't guarantee you safety, this is just a risk reduction approach.
 
 #### 2. Spread disinformation
-The harder it is to find accurate info for someone who is *definitely you*, the lower your risk of doxxing. Keep in mind that random assholes on the internet are usually down to fuck with lots of people, not just you. So if you are a hassle, sometimes they will just move on. Our [top 5 cybersecurity basics](https://github.com/actsecure/resources/wiki/Top-5-Cybersecurity-Basics#5-hide-your-identity) guide has some tips for hiding your identity.
+The harder it is to find accurate info for someone who is *definitely you*, the lower your risk of doxxing. Keep in mind that random assholes on the internet are usually down to fuck with lots of people, not just you. So if you are a hassle, sometimes they will just move on. Check out our guide on [[obfuscating your identity]] to learn more.
 
 #### 3. Pay someone else to clean up after you
 These services will basically do #1 for you, and generally they do a better job that you would. If you have the money, go for it. And pay for a friend who doesn't.
