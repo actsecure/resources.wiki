@@ -23,9 +23,10 @@ These services will basically do #1 for you, and generally they do a better job 
 
 Data broker | Opt-out method | Opt-out link
 --- | --- | ---
-Spokeo | Online | https://www.spokeo.com/optout
+Spokeo | Online only | https://www.spokeo.com/optout
 SpyDialer | Online | http://www.spydialer.com/optout.aspx
-Whitepages | Online | http://www.whitepages.com/suppression_requests `process is kind of a hassle though`
+Whitepages | Online + phone | http://www.whitepages.com/suppression_requests How to: https://brandyourself.com/blog/guide/opt-out-and-remove-listings-from-whitepages/
+BeenVerified | Online + email | https://www.beenverified.com/f/optout/search
 Instant Checkmate | Online | https://www.instantcheckmate.com/opt-out/
 PeopleSmart | Online | https://www.peoplesmart.com/optout-go
 USA People Search | Online | https://www.usa-people-search.com/manage/default.aspx
