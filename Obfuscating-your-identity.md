@@ -7,21 +7,23 @@
 >
 
 ## Principles
+### Build better habits over time
+Disappearing from the system all at once is extremely difficult, not to mention a huge hassle to maintain. Start small and work on being more mindful of your personal information.
+
 ### Make it convenient for yourself
 Make it easy for yourself. Using false data requires some discipline and you should absolutely build in safeguards and assume you will mess up from time to time.
 
 ### Maintain consistent false data
 To get false data to look plausible and get it to propagate through data brokers, it's best to maintain two or three consistent profiles of false data. Prepare a few plausible profiles in advance and use them consistently.
 
-### Spread misinformation by using it in your everyday life
-Most data brokers don't take submissions, but if you sign up for a CVS card that data will definitely find its way into a data broker. Sign up for discount clubs, edit your profile in the services you use. Register some cheap domain names and don't use whois protection (if you have any domain names already registered with your real name, make sure you [use whois protection](https://en.wikipedia.org/wiki/Domain_privacy)). 
-
 ## Testing the waters
 There are things you can do to improve your day-to-day trackability. These are foundational habits to get into that will help you if you decide you want to compartmentalize your identity more thoroughly.
 
 ### Use a password manager
+Password managers remember things for you, which means you can use harder to remember usernames / passwords, which means they will also be harder to track.
 
 ### Use an ad-blocker
+A lot of tracking happens via ads. Using an ad blocker like [Privacy Badger](https://www.eff.org/privacybadger) will make it harder for companies to create and sell profiles of your data.
 
 ### Don't use your legal name
 Your legal name unlocks a whole world of data brokers, public records, and internet history. If you can avoid using it, it will make it more difficult to dox you or hack into your personal life.
@@ -62,6 +64,9 @@ Once you've decided to compartmentalize, here are some tips for transitioning cl
 
 ### Keep track of your identities
 Plan out the identities you want to use, write down what they are for and all of their basic information. If you use a password manager, many have a "form fill" option that you can use to essentially manage identities. The form fill feature will make it an easy, one-click process. You can create profiles in [LastPass](https://support.logmeininc.com/lastpass/help/manage-your-form-fills-lp040002) or [1Password](https://support.1password.com/credit-card-address-filling/).
+
+### Propagating false data
+Most data brokers don't take submissions, but if you sign up for a CVS card that data will definitely find its way into a data broker. Sign up for discount clubs, edit your profile in the services you use. Register some cheap domain names and don't use whois protection (if you have any domain names already registered with your real name, make sure you [use whois protection](https://en.wikipedia.org/wiki/Domain_privacy)). 
 
 ### Delete your Facebook
 We know, it's rough. But your facebook account has a [unique ID](https://en.wikipedia.org/wiki/Unique_identifier) that will allow data brokers (and creeps) to track you. Changing your name on Facebook is not enough.
