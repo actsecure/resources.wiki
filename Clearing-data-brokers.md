@@ -20,6 +20,7 @@ These services will basically do #1 for you, and generally they do a better job 
 * https://www.abine.com/deleteme/landing.php
 
 ## Data brokers with an opt-out
+There are hundreds of data brokers out there, but here are some of the more popular ones that actually have an opt-out process.
 
 Data broker | Opt-out method | Opt-out link
 --- | --- | ---
