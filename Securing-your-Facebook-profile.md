@@ -1,3 +1,11 @@
+# Table of Contents
+* [Privacy settings](#privacy-settings)
+* [App integrations](#app-integrations)
+* [Tagging and timeline](#tagging-and-timeline)
+* [Relationships](#relationships)
+* [Profile pictures](#profile-pictures)
+* [How others view your profile](how-others-view-your-profile)
+
 # Privacy settings
 Access the Settings Menu by clicking the dropdown menu in the top-right, where you’ll find the **Privacy** controls, **Timeline and Tagging**, as well as your **Apps** info. We will work with all of those areas in this document. We advise you to do this work with your privacy settings on a laptop or desktop, not mobile.
 
@@ -28,7 +36,7 @@ Remember, your current Profile Pictures and Cover Photos are ALWAYS publicly vie
 
 ![Edit or Remove button at top-right of Cover Photos](Securing-your-Facebook-profile-images/1.jpg)
 
-# View as someone specific
+# How others view your profile
 If you have general concerns about what folks can see on your account (or more specifically what certain persons can see) there is a ‘View As’ mode you can access. When viewing your own profile, choose “View activity log” and “View as”. You can choose to view as “Public” or a certain person on Facebook.
 
 ![Profile page showing ellipsis menu in bottom-right of cover photo with "View As" option](Securing-your-Facebook-profile-images/7.jpg)
