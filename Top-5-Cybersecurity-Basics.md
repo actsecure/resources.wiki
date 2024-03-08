@@ -1,3 +1,12 @@
+# This doc is likely out of date. 
+## Generally, it's not good practice to keep outdated info like this up without at least mentioning that it's old. Sometimes, what used to be good advice becomes bad advice. This hasn't been looked at in many years at this point but anyone is invited to reach out if you'd like to help us update it.
+
+<br>
+<br>
+<br>
+<br>
+
+
 > # tl;dr: 
 > The tools to protect you will vary depending on who your attacker is.
 >
